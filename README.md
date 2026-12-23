@@ -7,6 +7,38 @@
   <img src="./assets/divider.svg" width="100%" alt="">
 </p>
 
+**AI-Native Senior Product Engineer & AI Systems Architect** — 10+ years shipping 0-to-1 products.
+
+- **Certifications:** Anthropic Claude Certified Architect — Foundations (`CCAR-F`) & Professional (`CCAR-P`)
+- **Focus:** Product & UX craft, hybrid deterministic + agentic systems, MCP/tool trust boundaries, evals, and multi-agent engineering workflows
+- **Currently:** Shipping local privacy-first desktop tools, B2B financial verification systems, and partnering with remote EU/DACH teams
+
+## Products
+
+### [FaceLock](https://github.com/tehmannx/face-lock)
+
+Local, privacy-first webcam screen locker with optional Telegram intruder alerts, a dark-mode local setup UI, and 3 deterministic guard modes (`Intruder Guard`, `Shoulder-Surf Shield`, `Walk-Away Auto-Lock`).
+
+**Direct Downloads:**
+
+<p>
+  <a href="https://github.com/tehmannx/face-lock/releases/download/v1.0.0/face-lock-1.0.0-macos-arm64.tar.gz">
+    <img src="https://img.shields.io/badge/macOS-arm64-22D3EE?style=for-the-badge&labelColor=080B1D" alt="Download FaceLock for macOS (arm64)">
+  </a>
+  <a href="https://github.com/tehmannx/face-lock/releases/download/v1.0.0/face-lock-1.0.0-windows-x86_64.zip">
+    <img src="https://img.shields.io/badge/Windows-x86__64-22D3EE?style=for-the-badge&labelColor=080B1D" alt="Download FaceLock for Windows (x86_64)">
+  </a>
+  <a href="https://github.com/tehmannx/face-lock/releases/download/v1.0.0/face-lock-1.0.0-linux-x86_64.tar.gz">
+    <img src="https://img.shields.io/badge/Linux-x86__64-22D3EE?style=for-the-badge&labelColor=080B1D" alt="Download FaceLock for Linux (x86_64)">
+  </a>
+</p>
+
+[SHA256SUMS.txt](https://github.com/tehmannx/face-lock/releases/download/v1.0.0/SHA256SUMS.txt) · [Release Notes](https://github.com/tehmannx/face-lock/releases/latest) · [Source & Docs](https://github.com/tehmannx/face-lock)
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="">
+</p>
+
 ### Stack
 
 <p align="center">
@@ -30,14 +62,13 @@
   <img src="./assets/divider.svg" width="100%" alt="">
 </p>
 
-### Say hi
+## Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tehmann">
-    <img src="https://img.shields.io/badge/LINKEDIN-080B1D?style=for-the-badge&logo=linkedin&logoColor=22D3EE">
+    <img src="https://img.shields.io/badge/LINKEDIN-080B1D?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn">
   </a>
   <a href="mailto:ehmannth@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-080B1D?style=for-the-badge&logo=gmail&logoColor=FF4D9D">
   </a>
 </p>
-
