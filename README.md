@@ -22,24 +22,24 @@ Local, privacy-first webcam screen locker with optional Telegram intruder alerts
 **Direct Downloads:**
 
 <p>
-  <a href="https://github.com/tehmannx/face-lock/releases/download/v1.0.0/face-lock-1.0.0-macos-arm64.tar.gz">
+  <a href="https://github.com/tehmannx/face-lock/releases/latest/download/face-lock-macos-arm64.tar.gz">
     <img src="https://img.shields.io/badge/macOS-arm64-22D3EE?style=for-the-badge&labelColor=080B1D" alt="Download FaceLock for macOS (arm64)">
   </a>
-  <a href="https://github.com/tehmannx/face-lock/releases/download/v1.0.0/face-lock-1.0.0-windows-x86_64.zip">
+  <a href="https://github.com/tehmannx/face-lock/releases/latest/download/face-lock-windows-x86_64.zip">
     <img src="https://img.shields.io/badge/Windows-x86__64-22D3EE?style=for-the-badge&labelColor=080B1D" alt="Download FaceLock for Windows (x86_64)">
   </a>
-  <a href="https://github.com/tehmannx/face-lock/releases/download/v1.0.0/face-lock-1.0.0-linux-x86_64.tar.gz">
+  <a href="https://github.com/tehmannx/face-lock/releases/latest/download/face-lock-linux-x86_64.tar.gz">
     <img src="https://img.shields.io/badge/Linux-x86__64-22D3EE?style=for-the-badge&labelColor=080B1D" alt="Download FaceLock for Linux (x86_64)">
   </a>
 </p>
 
-[SHA256SUMS.txt](https://github.com/tehmannx/face-lock/releases/download/v1.0.0/SHA256SUMS.txt) · [Release Notes](https://github.com/tehmannx/face-lock/releases/latest) · [Source & Docs](https://github.com/tehmannx/face-lock)
+[SHA256SUMS.txt](https://github.com/tehmannx/face-lock/releases/latest/download/SHA256SUMS.txt) · [Install & Verify](https://github.com/tehmannx/face-lock#download) · [Release Notes](https://github.com/tehmannx/face-lock/releases/latest) · [Source & Docs](https://github.com/tehmannx/face-lock)
 
 <p align="center">
   <img src="./assets/divider.svg" width="100%" alt="">
 </p>
 
-### Stack
+## Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,nestjs,html,css,tailwind&theme=dark">
@@ -69,6 +69,6 @@ Local, privacy-first webcam screen locker with optional Telegram intruder alerts
     <img src="https://img.shields.io/badge/LINKEDIN-080B1D?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn">
   </a>
   <a href="mailto:ehmannth@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-080B1D?style=for-the-badge&logo=gmail&logoColor=FF4D9D">
+    <img src="https://img.shields.io/badge/EMAIL-080B1D?style=for-the-badge&logo=gmail&logoColor=FF4D9D" alt="Email">
   </a>
 </p>
